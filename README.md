@@ -14,7 +14,6 @@ make brew-install
 make brewfile-install
 make zsh-install zsh-install-plugins
 make tmux-tpm-install
-make nvim-subtree-init
 make stow               # stows kitty/nvim/starship/tmux/ssh
 make ssh-enable-macos   # loads ~/.ssh/id_* into keychain
 ```
